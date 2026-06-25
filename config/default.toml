@@ -1,0 +1,74 @@
+# SRT Agent — Default Configuration
+# Located at: config/default.toml
+# Override via: ~/.config/srt-agent/settings.toml  (Linux/macOS)
+#               %APPDATA%\srt-agent\settings.toml   (Windows)
+
+[app]
+name = "SRT Agent"
+version = "1.0.0"
+theme = "dark"                     # "light" | "dark" | "system"
+log_level = "INFO"                 # DEBUG | INFO | WARNING | ERROR | CRITICAL
+log_to_file = true
+max_log_size_mb = 10
+log_backup_count = 5
+
+[paths]
+# Leave empty to use platform defaults (~/Movies/SRTAgent/...)
+input_dir = ""
+output_dir = ""
+temp_dir = ""
+models_dir = ""
+database_path = ""
+
+[transcription]
+model = "base"                     # tiny | base | small | medium | large-v3 | large-v3-turbo
+device = "auto"                    # auto | cpu | cuda | mps
+compute_type = "auto"              # auto | int8 | float16 | float32
+language = ""                      # "" = auto-detect; "en", "hi", "ja", etc.
+beam_size = 5
+vad_filter = true
+vad_threshold = 0.5
+word_timestamps = true
+threads = 4
+chunk_length = 30                  # seconds per audio chunk
+
+[subtitle]
+max_line_length = 42               # characters per line
+max_lines = 2
+min_duration_ms = 800              # merge segments shorter than this
+gap_merge_ms = 100                 # merge segments with gap smaller than this
+formats = ["srt", "vtt", "ass"]
+encoding = "utf-8"
+include_confidence = false
+
+[ollama]
+enabled = true
+base_url = "http://localhost:11434"
+model = "qwen3:8b"
+timeout_seconds = 120
+batch_size = 30                    # subtitle blocks per LLM request (20–50)
+max_retries = 3
+grammar_correction = true
+punctuation = true
+filler_word_removal = true
+
+[translation]
+enabled = false
+target_language = "en"
+batch_size = 30
+preserve_formatting = true
+
+[watcher]
+enabled = true
+recursive = false
+poll_interval_seconds = 2.0
+video_extensions = ["mp4", "mov", "mkv", "avi", "webm"]
+debounce_seconds = 3.0
+
+[processing]
+max_concurrent_jobs = 2
+retry_attempts = 3
+retry_delay_seconds = 5
+auto_retry_on_failure = true
+delete_temp_on_success = true
+skip_existing = true               # skip video if output subtitles already exist

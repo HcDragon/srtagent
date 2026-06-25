@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,10,10,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:294.00,Default,,0,0,0,,If you only have 24 hours in a day,
+Dialogue: 0,0:00:334.00,0:00:698.00,Default,,0,0,0,,your success is dependent upon how you use{\N}the 24.
+Dialogue: 0,0:00:803.00,0:00:1032.00,Default,,0,0,0,,You gotta hear me, people talk about open{\N}went free,
+Dialogue: 0,0:00:1072.00,0:00:1328.00,Default,,0,0,0,,you know, Ted Turner, Warren Buffett,{\N}listen to me.
+Dialogue: 0,0:00:1352.00,0:00:1476.00,Default,,0,0,0,,I don't care how much money you make,
+Dialogue: 0,0:00:1506.00,0:00:1670.00,Default,,0,0,0,,you only get 24 hours in a day,
+Dialogue: 0,0:00:1684.00,0:00:2342.00,Default,,0,0,0,,and the difference between Oprah and the{\N}person that's broke is Oprah uses her 24 …
+Dialogue: 0,0:00:2476.00,0:00:2750.00,Default,,0,0,0,,That's it, listen to me, that's it, you{\N}get 24.
+Dialogue: 0,0:00:2798.00,0:00:3014.00,Default,,0,0,0,,I don't care if you broke, you grew up{\N}broke,
+Dialogue: 0,0:00:3050.00,0:00:3168.00,Default,,0,0,0,,I don't care if you grew up rich,
+Dialogue: 0,0:00:3211.00,0:00:3434.00,Default,,0,0,0,,I don't care if you're in college, you're{\N}not in college,
+Dialogue: 0,0:00:3460.00,0:00:3826.00,Default,,0,0,0,,you only get 24 hours, and I blew up{\N}literally.
+Dialogue: 0,0:00:3890.00,0:00:4090.00,Default,,0,0,0,,I went from being a high school dropout
+Dialogue: 0,0:00:4144.00,0:00:4450.00,Default,,0,0,0,,to selling six thousand books in less than{\N}six months. What happened?
+Dialogue: 0,0:00:4484.00,0:00:4578.00,Default,,0,0,0,,My 24 hours.
+Dialogue: 0,0:00:4656.00,0:00:5088.00,Default,,0,0,0,,I was like, okay, Eric, you gotta get a{\N}grip on your 24 hours because you're abou…
+Dialogue: 0,0:00:5130.00,0:00:5256.00,Default,,0,0,0,,And that's all I need you to do for me.
+Dialogue: 0,0:00:5278.00,0:00:5442.00,Default,,0,0,0,,I can tell you all about your life.
+Dialogue: 0,0:00:5470.00,0:00:5774.00,Default,,0,0,0,,If you just write down your 24 hour{\N}schedule for me, you let me look at it.
+Dialogue: 0,0:00:5796.00,0:00:5936.00,Default,,0,0,0,,I can tell you where you're going to be in{\N}five years.
+Dialogue: 0,0:00:5958.00,0:01:76.00,Default,,0,0,0,,I can tell you where you're going to be in{\N}10 years.
+Dialogue: 0,0:01:96.00,0:01:312.00,Default,,0,0,0,,I can tell you where you're going to be in{\N}20 years if you keep that schedule.
